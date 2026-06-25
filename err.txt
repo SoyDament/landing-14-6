@@ -1,0 +1,99 @@
+﻿
+> casamiento@0.0.0 build
+> vite build
+
+[36mvite v7.3.1 [32mbuilding client environment for production...[36m[39m
+transforming...
+[32mÔ£ô[39m 395 modules transformed.
+node.exe : 
+[31mÔ£ù[39m Build 
+failed in 1.54s
+En línea: 1 Carácter: 1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo      
+        : NotSpecified  
+  : ([31mÔ£ù[39m Bu   
+ ild failed in 1.54s    
+:String) [], Remote    
+Exception
+    + FullyQualifiedErr 
+   orId : NativeComman  
+  dError
+ 
+[31merror during build:
+[31m[vite-plugin-pwa:bu
+ild] [plugin 
+vite-plugin-pwa:build] s
+rc/components/panel/Wish
+listTab.jsx: There was 
+an error during the 
+build:
+  Could not resolve 
+"../firebase" from "src/
+components/panel/Wishlis
+tTab.jsx"
+Additionally, handling 
+the error in the 
+'buildEnd' hook caused 
+the following error:
+  Could not resolve 
+"../firebase" from "src/
+components/panel/Wishlis
+tTab.jsx"[31m
+file: [36mC:/Users/Mari
+ana/Desktop/Casamiento/s
+rc/components/panel/Wish
+listTab.jsx[31m
+    at getRollupError (f
+ile:///C:/Users/Mariana/
+Desktop/Casamiento/node_
+modules/rollup/dist/es/s
+hared/parseAst.js:402:41
+)
+    at file:///C:/Users/
+Mariana/Desktop/Casamien
+to/node_modules/rollup/d
+ist/es/shared/node-entry
+.js:23444:39
+    at async catchUnfini
+shedHookActions (file://
+/C:/Users/Mariana/Deskto
+p/Casamiento/node_module
+s/rollup/dist/es/shared/
+node-entry.js:22902:16)
+    at async 
+rollupInternal (file:///
+C:/Users/Mariana/Desktop
+/Casamiento/node_modules
+/rollup/dist/es/shared/n
+ode-entry.js:23427:5)
+    at async 
+buildEnvironment (file:/
+//C:/Users/Mariana/Deskt
+op/Casamiento/node_modul
+es/vite/dist/node/chunks
+/config.js:33541:12)
+    at async 
+Object.build (file:///C:
+/Users/Mariana/Desktop/C
+asamiento/node_modules/v
+ite/dist/node/chunks/con
+fig.js:33900:19)
+    at async 
+Object.buildApp (file://
+/C:/Users/Mariana/Deskto
+p/Casamiento/node_module
+s/vite/dist/node/chunks/
+config.js:33897:153)
+    at async 
+CAC.<anonymous> (file://
+/C:/Users/Mariana/Deskto
+p/Casamiento/node_module
+s/vite/dist/node/cli.js:
+629:3)[39m

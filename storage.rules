@@ -1,0 +1,36 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /{allPaths=**} {
+      // Permitir lectura pública para la galería
+      allow read: if true;
+      
+      // Función para verificar si es administrador
+      function isAdmin() {
+        return request.auth != null && (
+          request.auth.token.email.lower() == 'damiangcarballo@gmail.com' ||
+          request.auth.token.email.lower() == 'somoscatorceseis@gmail.com' ||
+          request.auth.token.email.lower() == 'dobalmarian@gmail.com' ||
+          request.auth.token.email.lower() == 'marianadobal@gmail.com'
+        );
+      }
+
+      // Reglas de creación
+      allow create: if 
+        // 1. Los administradores pueden subir cualquier tipo de archivo y tamaño
+        isAdmin() || 
+        (
+          // 2. Los invitados pueden subir:
+          (
+            // Fotos (hasta 5MB por si acaso, aunque comprimimos a 1.5MB)
+            (request.resource.contentType.matches('image/.*') && request.resource.size < 5 * 1024 * 1024) ||
+            // Videos (hasta 30MB para videos de 20s en buena calidad)
+            (request.resource.contentType.matches('video/.*') && request.resource.size < 30 * 1024 * 1024)
+          )
+        );
+                    
+      // Solo administradores pueden borrar o actualizar
+      allow update, delete: if isAdmin();
+    }
+  }
+}

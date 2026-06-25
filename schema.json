@@ -1,0 +1,110 @@
+{
+  "projs": [
+    {
+      "cid": 0,
+      "name": "id",
+      "type": "varchar(36)",
+      "notnull": 1,
+      "dflt_value": null,
+      "pk": 1
+    },
+    {
+      "cid": 1,
+      "name": "name",
+      "type": "varchar(255)",
+      "notnull": 1,
+      "dflt_value": null,
+      "pk": 0
+    },
+    {
+      "cid": 2,
+      "name": "type",
+      "type": "varchar(36)",
+      "notnull": 1,
+      "dflt_value": null,
+      "pk": 0
+    },
+    {
+      "cid": 3,
+      "name": "createdAt",
+      "type": "datetime(3)",
+      "notnull": 1,
+      "dflt_value": "STRFTIME('%Y-%m-%d %H:%M:%f', 'NOW')",
+      "pk": 0
+    },
+    {
+      "cid": 4,
+      "name": "updatedAt",
+      "type": "datetime(3)",
+      "notnull": 1,
+      "dflt_value": "STRFTIME('%Y-%m-%d %H:%M:%f', 'NOW')",
+      "pk": 0
+    },
+    {
+      "cid": 5,
+      "name": "icon",
+      "type": "TEXT",
+      "notnull": 0,
+      "dflt_value": null,
+      "pk": 0
+    },
+    {
+      "cid": 6,
+      "name": "description",
+      "type": "varchar(512)",
+      "notnull": 0,
+      "dflt_value": null,
+      "pk": 0
+    },
+    {
+      "cid": 7,
+      "name": "creatorId",
+      "type": "varchar",
+      "notnull": 0,
+      "dflt_value": null,
+      "pk": 0
+    }
+  ],
+  "rels": [
+    {
+      "cid": 0,
+      "name": "projectId",
+      "type": "varchar(36)",
+      "notnull": 1,
+      "dflt_value": null,
+      "pk": 1
+    },
+    {
+      "cid": 1,
+      "name": "userId",
+      "type": "varchar",
+      "notnull": 1,
+      "dflt_value": null,
+      "pk": 2
+    },
+    {
+      "cid": 2,
+      "name": "role",
+      "type": "varchar",
+      "notnull": 1,
+      "dflt_value": null,
+      "pk": 0
+    },
+    {
+      "cid": 3,
+      "name": "createdAt",
+      "type": "datetime(3)",
+      "notnull": 1,
+      "dflt_value": "STRFTIME('%Y-%m-%d %H:%M:%f', 'NOW')",
+      "pk": 0
+    },
+    {
+      "cid": 4,
+      "name": "updatedAt",
+      "type": "datetime(3)",
+      "notnull": 1,
+      "dflt_value": "STRFTIME('%Y-%m-%d %H:%M:%f', 'NOW')",
+      "pk": 0
+    }
+  ]
+}

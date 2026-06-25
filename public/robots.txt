@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://catorceseis.com.ar/sitemap.xml

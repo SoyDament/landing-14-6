@@ -1,0 +1,80 @@
+{
+  "name": "Backend del Catecismo",
+  "nodes": [
+    {
+      "parameters": {
+        "path": "catecismo-search",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "id": "1",
+      "name": "Receptor (Webhook React)",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [
+        200,
+        300
+      ],
+      "webhookId": "catecismo-search"
+    },
+    {
+      "parameters": {
+        "url": "http://localhost:5173/data/catecismo.json",
+        "options": {
+          "allowUnauthorizedCerts": false
+        }
+      },
+      "id": "2",
+      "name": "Descargar BD Firebase (HTTP)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [
+        420,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const webhookItems = $items('Receptor (Webhook React)');\nconst queryParams = (webhookItems[0] && webhookItems[0].json && webhookItems[0].json.query) || {};\nconst q = queryParams.q ? queryParams.q.toLowerCase() : null;\nconst contextId = queryParams.context ? parseInt(queryParams.context) : null;\n\nconst dbItems = $items('Descargar BD Firebase (HTTP)');\nlet db = [];\nif (dbItems.length === 1 && Array.isArray(dbItems[0].json)) db = dbItems[0].json;\nelse if (dbItems.length > 1) db = dbItems.map(item => item.json);\nelse if (dbItems.length === 1 && dbItems[0].json && Array.isArray(dbItems[0].json.data)) db = dbItems[0].json.data;\n\nif (!Array.isArray(db) || db.length === 0) return [{ json: { error: \"DB descargada no válida o vacía.\" } }];\n\nconst normalize = (str) => str ? String(str).normalize(\"NFD\").replace(/[\\u0300-\\u036f]/g, \"\").toLowerCase() : '';\n\nif (contextId) {\n  const prev = db.find(i => parseInt(String(i.numeral || '').replace(/\\D/g, '')) === contextId - 1) || null;\n  const next = db.find(i => parseInt(String(i.numeral || '').replace(/\\D/g, '')) === contextId + 1) || null;\n  return [{ json: { prev, next } }];\n}\n\nif (q) {\n  const nQ = normalize(q);\n  const results = db.filter(item => \n      normalize(item.numeral) === nQ || \n      normalize(item.numeral) === `#${nQ}` ||\n      normalize(item.title).includes(nQ) ||\n      normalize(item.text).includes(nQ)\n  );\n  return [{ json: { results } }];\n}\n\nreturn [{ json: { error: \"Petición sin consulta.\" } }];"
+      },
+      "id": "3",
+      "name": "Filtrado Inteligente (JS)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        660,
+        300
+      ]
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Receptor (Webhook React)": {
+      "main": [
+        [
+          {
+            "node": "Descargar BD Firebase (HTTP)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Descargar BD Firebase (HTTP)": {
+      "main": [
+        [
+          {
+            "node": "Filtrado Inteligente (JS)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "dd8ce1e5-79a0-4f51-a9f9-e30e63deef89"
+}

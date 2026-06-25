@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#eebd2b",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221d10",
+                    },
+                    fontFamily: {
+                        "display": ["Noto Serif", "serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<title>Mariana &amp; Damian - Nuestra Boda</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark text-stone-800 dark:text-stone-200 antialiased selection:bg-primary/30">
+<!-- Main Container (Mobile Form Factor) -->
+<div class="relative min-h-screen max-w-[430px] mx-auto overflow-hidden bg-background-light dark:bg-background-dark shadow-2xl">
+<!-- Hero Background Layer -->
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-stone-900/40 z-10"></div>
+<img alt="Romantic garden wedding setting" class="w-full h-full object-cover filter sepia-[0.4] brightness-90" data-alt="Dreamy sepia garden with soft focus trees" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAN67XidqqPVPBFvgMbLOxutHCIiK8xf6Q3kZPOj7QNKf3-ZF1uY8GsHkMObjec85wZhMSzQhyIJDwRW2R9L7reGy0YnWgY1Vf5U0sz26182EX2z1EFsp4pEz2fVdJxpEkBD0YOPt8ErwGq-v7Ja2U1ZGpwVg1hejuqBH_NertXpdMOC8b9ori5SfLjnkp-p2af69x519gWfdgWEsfTFECg782CCIbxUITmbMpixocqD__FgWakqS-BCkMtoH_xE3KNve_ruqBq8WZ"/>
+<!-- Golden Particle Overlay (CSS Gradient Simulation) -->
+<div class="absolute inset-0 z-20 pointer-events-none bg-[radial-gradient(circle_at_20%_30%,rgba(238,189,43,0.15)_0%,transparent_50%),radial-gradient(circle_at_80%_70%,rgba(238,189,43,0.1)_0%,transparent_40%)]"></div>
+</div>
+<!-- Safe Area Inset (Top) -->
+<div class="relative z-30 h-12 w-full flex items-center justify-between px-8 pt-4">
+<span class="text-xs tracking-widest uppercase text-white/80 font-light">M &amp; D</span>
+<span class="material-icons text-white/80 text-lg">favorite_border</span>
+</div>
+<!-- Main Content Wrapper -->
+<div class="relative z-30 px-8 flex flex-col items-center justify-center min-h-[85vh] text-center">
+<!-- Header Section -->
+<div class="mb-2">
+<p class="text-primary tracking-[0.3em] text-[10px] uppercase mb-4 opacity-90 font-semibold">Nuestra Boda</p>
+<h1 class="text-4xl md:text-5xl text-white leading-tight font-light italic mb-2">
+                    Mariana <span class="block text-3xl font-normal not-italic my-1 text-primary">&amp;</span> Damian
+                </h1>
+<div class="w-12 h-[1px] bg-primary/60 mx-auto mt-6"></div>
+</div>
+<!-- Date and Location -->
+<div class="mt-8 space-y-2">
+<p class="text-white text-xl tracking-widest font-light">14 . 06 . 2026</p>
+<p class="text-white/70 text-sm tracking-wide font-light">Hacienda Los Laureles, Oaxaca</p>
+</div>
+<!-- Countdown Timer -->
+<div class="mt-16 w-full max-w-xs">
+<div class="grid grid-cols-4 gap-3">
+<div class="flex flex-col items-center bg-white/10 backdrop-blur-md rounded-lg py-3 border border-white/10">
+<span class="text-xl font-normal text-primary">284</span>
+<span class="text-[9px] uppercase tracking-tighter text-white/60">Días</span>
+</div>
+<div class="flex flex-col items-center bg-white/10 backdrop-blur-md rounded-lg py-3 border border-white/10">
+<span class="text-xl font-normal text-primary">12</span>
+<span class="text-[9px] uppercase tracking-tighter text-white/60">Hrs</span>
+</div>
+<div class="flex flex-col items-center bg-white/10 backdrop-blur-md rounded-lg py-3 border border-white/10">
+<span class="text-xl font-normal text-primary">45</span>
+<span class="text-[9px] uppercase tracking-tighter text-white/60">Min</span>
+</div>
+<div class="flex flex-col items-center bg-white/10 backdrop-blur-md rounded-lg py-3 border border-white/10">
+<span class="text-xl font-normal text-primary">09</span>
+<span class="text-[9px] uppercase tracking-tighter text-white/60">Seg</span>
+</div>
+</div>
+</div>
+<!-- Message -->
+<p class="mt-12 text-white/80 text-sm italic font-light max-w-[240px] leading-relaxed">
+                "Nos encantaría que nos acompañes en el inicio de nuestra historia más bella."
+            </p>
+<!-- RSVP Button -->
+<div class="mt-10 w-full px-6">
+<button class="w-full bg-primary hover:bg-primary/90 text-stone-900 font-medium py-4 rounded-xl transition-all shadow-lg active:scale-[0.98] uppercase tracking-widest text-xs">
+                    Confirmar Asistencia
+                </button>
+<button class="mt-4 w-full bg-white/5 border border-white/20 text-white font-light py-4 rounded-xl backdrop-blur-sm transition-all text-xs tracking-widest uppercase">
+                    Ver Mesa de Regalos
+                </button>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-8 left-0 right-0 z-30 flex flex-col items-center animate-bounce opacity-40">
+<span class="text-[9px] uppercase tracking-[0.4em] text-white mb-2">Desliza</span>
+<span class="material-icons text-white text-sm">expand_more</span>
+</div>
+<!-- Bottom Safe Area Decoration -->
+<div class="absolute bottom-0 left-0 right-0 h-1 bg-primary/20 z-40"></div>
+</div>
+<!-- Decorative background for desktop view -->
+<div class="hidden lg:block fixed inset-0 -z-50 bg-stone-100 dark:bg-stone-950">
+<div class="absolute inset-0 opacity-10 bg-[radial-gradient(#eebd2b_1px,transparent_1px)] [background-size:20px_20px]"></div>
+</div>
+</body></html>

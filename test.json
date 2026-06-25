@@ -1,0 +1,31 @@
+{
+  "results": [
+    {
+      "testament": 2,
+      "section": 5,
+      "book": "Juan",
+      "chapter": 3,
+      "versedescr": null,
+      "verse": "16",
+      "verseequiv": "",
+      "verseorigin": null,
+      "text": "Sí, Dios amó tanto al mundo, que entregó a su Hijo único para que todo el que cree en él no muera, sino que tenga Vida eterna. ",
+      "title1": null,
+      "title2": null,
+      "title3": null,
+      "version": "BLPD",
+      "bookabbrev": "Jn",
+      "booknum": 49,
+      "univbooknum": "50",
+      "originalquery": "Juan3,16"
+    }
+  ],
+  "errors": [],
+  "info": {
+    "ENDPOINT_VERSION": "3.0",
+    "detectedNotation": "ENGLISH",
+    "bibleVersionsInfo": {
+      "BLPD": "Libro del Pueblo de Dios|2015|es|1|CATHOLIC|Fundación Palabra de Vida y Editorial Verbo Divino|La Fundación Palabra de Vida se creó para la difusión de “El Libro del Pueblo de Dios. La Biblia”, una traducción que llevó a dos de sus  miembros, los Padres Alfredo Bernardo Trusso y Armando Jorge Levoratti, veintidos años de intenso trabajo. Lógicamente en un tiempo en el cual no había computadoras y las imprentas no tenían la tecnología que tienen hoy en día.\r\nEsta traducción fue aceptada inmediatamente en nuestro país y fue así que la Conferencia Episcopal Argentina la reconoció como texto oficial de la Iglesia. Y no sólo nuestro país, sino también las Conferencias Episcopales de Chile, Paraguay y Uruguay.\r\nAños más tarde del fallecimiento del Padre Trusso, el Padre Levoratti se dedicó a actualizar varias introducciones y notas de este Libro. Y a raíz de esta nueva  versión se puso en contacto con la Editorial Verbo Divino y le cedió sus derechos de la traducción. Por su parte el Padre Trusso había cedido sus derechos a la Fundación.\r\nEl P. Levoratti junto con los otros miembros de la Fundación reunidos con la Editorial Verbo Divino decidieron titularla “La Biblia. Libro del Pueblo de Dios”, para seguir la continuidad de la traducción original. El Padre Levoratti falleció hace ya unos años.\r\nLa edición “El Libro del Pueblo de Dios. La Biblia”, que nos edita la Editorial San Pablo, sigue teniendo vigencia  con las introducciones parciales a los principales capítulos, mientras que en la posterior fueron agregadas a las notas."
+    }
+  }
+}
